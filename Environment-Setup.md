@@ -80,5 +80,5 @@ Use these for configs bootnode\_url and bootnode\_key, respectively.
 
 ## Deploy stack
 
-    docker stack deploy -c ./simnet.yml simnet
+    docker stack deploy -c ./simnet.yml eth
 
